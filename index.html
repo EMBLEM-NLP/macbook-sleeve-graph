@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the drawing, 3D model, and paper-proof revision relationships for the MacBook Air and Pro cardboard sleeves.">
+  <meta name="theme-color" content="#f5f5ef">
+  <title>MacBook Sleeve Revision Map</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="revisions.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./" aria-label="MacBook Sleeve Engineering home">
+        <span class="sleeve-mark" aria-hidden="true"></span>
+        <span>MacBook Sleeve Engineering</span>
+      </a>
+      <div class="snapshot">
+        <span>Graph snapshot</span>
+        <time id="snapshot"></time>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <p class="overline">Public overview</p>
+      <h1>Sleeve revision map</h1>
+      <p class="subtitle">MacBook Air 13 M5 and MacBook Pro 14 M5 Max</p>
+    </div>
+
+    <div class="view-bar">
+      <nav class="views" aria-label="Revision views">
+        <button type="button" data-view="drawings" aria-pressed="true" aria-controls="view">Drawings &amp; 3D</button>
+        <button type="button" data-view="cricut" aria-pressed="false" aria-controls="view">Cricut versions</button>
+        <button type="button" data-view="timeline" aria-pressed="false" aria-controls="view">Timeline</button>
+      </nav>
+      <div class="models" role="group" aria-label="Filter by sleeve">
+        <button type="button" data-model="both" aria-pressed="true">Both</button>
+        <button type="button" data-model="air" aria-pressed="false">Air 13</button>
+        <button type="button" data-model="pro" aria-pressed="false">Pro 14</button>
+      </div>
+    </div>
+
+    <div class="workspace">
+      <section class="panel explorer" aria-labelledby="view-title">
+        <div class="panel-heading">
+          <h2 id="view-title">Drawing dependencies</h2>
+          <span id="summary" class="result-count" aria-live="polite"></span>
+        </div>
+        <div id="view"></div>
+        <div id="legend" class="legend">
+          <span><i aria-hidden="true" class="key-air"></i> Air 13</span>
+          <span><i aria-hidden="true" class="key-pro"></i> Pro 14</span>
+          <span><i aria-hidden="true" class="key-shared"></i> Shared</span>
+          <span><i aria-hidden="true" class="key-superseded"></i> Superseded</span>
+        </div>
+      </section>
+      <aside class="panel inspector" aria-labelledby="selected-title">
+        <div id="detail"></div>
+      </aside>
+    </div>
+    <noscript><p>The interactive revision map requires JavaScript.</p></noscript>
+    <footer class="footer">This overview covers selected revision relationships. Physical fit remains open.</footer>
+  </main>
+</body>
+</html>
